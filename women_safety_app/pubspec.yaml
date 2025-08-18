@@ -1,0 +1,37 @@
+name: women_safety_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  camera: ^0.11.0+2
+  firebase_auth: ^6.0.1
+  firebase_core: ^4.0.0
+  firebase_database: ^12.0.0
+  firebase_storage: ^13.0.0
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^1.35.5
+  flutter_dotenv: ^5.2.1
+  geolocator: ^13.0.2
+  google_fonts: ^6.3.0
+  google_maps_flutter: ^2.10.1
+  http: ^1.5.0
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  permission_handler: ^11.3.1
+  provider: ^6.1.5
+  shake: ^3.0.0
+  url_launcher: ^6.3.1
+  sensors_plus: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
